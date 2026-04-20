@@ -1,0 +1,13 @@
+.mplconfig/
+
+__pycache__/
+*.py[cod]
+
+data/
+
+venv/
+venv.py312_cu118/
+venv_conda_test/
+.venv/
+
+.DS_Store
